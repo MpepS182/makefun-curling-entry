@@ -59,7 +59,9 @@ export function collide(stones) {
         a.vx -= impulse * nx; a.vy -= impulse * ny;
         b.vx += impulse * nx; b.vy += impulse * ny;
         a.spin *= 0.6; b.spin = b.spin * 0.6 + a.spin * 0.2;
-        if (collide.onClick) collide.onClick(Math.min(1, -rel / 320));
+        if (collide.onClick) {
+          collide.onClick(Math.min(1, -rel / 320), (a.x + b.x) / 2, (a.y + b.y) / 2, a.team !== b.team);
+        }
       }
     }
   }

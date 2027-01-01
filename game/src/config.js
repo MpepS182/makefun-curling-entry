@@ -1,7 +1,7 @@
 // Shared layout and tuning for Button & Broom.
 // The sheet runs left (hack) to right (house) so it fills a 16:9 screen.
 export const VIEW = { w: 1280, h: 720 };
-export const SHEET = { x: 36, y: 118, w: 1208, h: 520 };
+export const SHEET = { x: 36, y: 132, w: 1208, h: 498 };
 export const HOUSE = { x: 1052, y: SHEET.y + SHEET.h / 2, rings: [150, 104, 58, 20] };
 export const HACK = { x: 128, y: HOUSE.y };
 export const HOG_X = 330;              // stones stopping before this line are removed
